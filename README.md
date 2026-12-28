@@ -2,7 +2,7 @@
 
 A physics-based fantasy roguelike where everyone you meet has a reason for what they do.
 
-**This is an early playtest.** Expect rough edges. It is single player for now.
+**This is an early playtest.** Expect rough edges. Play alone, or together with friends (first version).
 
 ## Download
 
@@ -14,15 +14,28 @@ The game is not signed yet, so Windows may say it "protected your PC". To play a
 
 You need 64-bit Windows 10 or 11 and a graphics card that supports DirectX 12.
 
-## New in Playtest 2
+## New in Playtest 3
 
-- **A world full of people.** About fifty kinds of groups instead of sixteen: woodcutters, peddlers, scouts, poachers, toll gangs, refugees, dead who only walk at night, and many more. Those close to home are harmless. Danger grows with distance.
-- **Gremlins.** Small, loud, orange and brave only in numbers.
-- **Groups that hate each other** cross paths, so you may walk into a fight you did not start.
-- **Rivers, lakes and a sea** with currents, waterfalls and waves that grow with the wind.
-- **Your weapon is solid.** It bumps into trees, walls and people at all times, and only hurts when it is swung hard enough. Tougher things need a stronger swing.
+- **Play together (first version).** One of you opens their world, the others join it. You build, fight, loot and trade in the same place, and the host's world remembers what everybody carries.
+- **New goblins and gremlins**, sculpted and painted from scratch.
+- **Aim your swings.** Heads, bodies, arms and legs take blows differently, armor protects what it covers, bones break, and limbs can come off.
+- **Classes, magic and rune stones**, with stats that grow by using them and help each other.
+- **Chests you can break open**, loot on anybody, and many more weapons, potions and things to wear.
+- **Beasts, useful plants, weather and fog**, and a voice for every kind of land.
 
-A world saved in Playtest 1 can still be opened, but the land has changed, so starting a new one is better (press F10 twice).
+A world saved in an older playtest may still open, but too much has changed, so starting a new one is better (press F10 twice).
+
+## Playing together
+
+Everybody needs the same version of the game.
+
+1. The host presses **F7** in their world. The game shows an address and copies it.
+2. The host sends it to their friends.
+3. The friends copy it and press **F8** in the game.
+
+In the same home this should work directly. **Over the internet**, the host has to open UDP port 7777 in their router ("port forwarding") and send friends their public address instead of the one the game shows. Only give it to people you trust.
+
+This has been tested on a single computer so far, not yet between two homes. If it does not work for you, please tell us what the game said.
 
 ## Controls
 
