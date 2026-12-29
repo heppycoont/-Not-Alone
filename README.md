@@ -14,6 +14,17 @@ The game is not signed yet, so Windows may say it "protected your PC". To play a
 
 You need 64-bit Windows 10 or 11 and a graphics card that supports DirectX 12.
 
+## New in Playtest 4
+
+- **Everything breaks into pieces.** Walls, houses, carts, boulders and trees come apart where you hit them, and the pieces have weight and stay.
+- **Disasters in five levels.** Hurricanes, blizzards, tornadoes, earthquakes and wildfires, from a nuisance to a catastrophe.
+- **36 new creatures**, three for every kind of land. Some hide in the ground, some steal your loot.
+- **Traces of fights you never saw.** Read what happened, search the place, bury the dead. Others will find what you leave behind, too.
+- **Powers combine.** Fire that meets ice becomes Frostflame. There are 36 combinations.
+- **Every class moves its own way.** Mages glide, warriors charge, rogues step through shadows.
+- **People with lives.** They have trades, schedules, markets and trade roads. New painted people and dwarves, too.
+- **Join friends through Steam.** The host presses F7, friends press F8.
+
 ## New in Playtest 3
 
 - **Play together (first version).** One of you opens their world, the others join it. You build, fight, loot and trade in the same place, and the host's world remembers what everybody carries.
@@ -29,13 +40,17 @@ A world saved in an older playtest may still open, but too much has changed, so 
 
 Everybody needs the same version of the game.
 
+**With Steam running**, the host presses **F7** and friends on Steam press **F8**. Steam calls the game "Spacewar" for now.
+
+**Without Steam:**
+
 1. The host presses **F7** in their world. The game shows an address and copies it.
 2. The host sends it to their friends.
 3. The friends copy it and press **F8** in the game.
 
 In the same home this should work directly. **Over the internet**, the host has to open UDP port 7777 in their router ("port forwarding") and send friends their public address instead of the one the game shows. Only give it to people you trust.
 
-This has been tested on a single computer so far, not yet between two homes. If it does not work for you, please tell us what the game said.
+This has only been tested on a single computer so far, not yet between two homes and not yet through Steam between two people. If it does not work for you, please tell us what the game said.
 
 ## Controls
 
