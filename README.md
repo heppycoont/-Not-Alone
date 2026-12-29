@@ -14,6 +14,16 @@ The game is not signed yet, so Windows may say it "protected your PC". To play a
 
 You need 64-bit Windows 10 or 11 and a graphics card that supports DirectX 12.
 
+## New in Playtest 5
+
+- **A mind for everybody.** People have a character, worries, friends and rivals. They remember what you did, tell others, and sometimes get it wrong. Those you helped may refuse to fight you.
+- **Every fight is a risk.** You start no stronger than the weakest bandit. Lost limbs stay lost, unless you find one of the rare cures.
+- **Enemies who remember you.** Whoever kills you, or gets away, grows stronger, earns a title and comes back.
+- **Companions.** Press Y to hire somebody, or to take along a strong enemy who kneels. Up to three.
+- **Past lives.** Your old body stays in the world. Bury it and your next character learns from it, or leave it and see what happens.
+- **A new class: the vampire.**
+- **New human bodies.** Every human is redrawn in one style, and stats show: strength makes them bulky, dexterity lean and cut.
+- **Heavy armor has a price.** Plate shortens your swings, heavy boots and greaves slow you down.
 ## New in Playtest 4
 
 - **Everything breaks into pieces.** Walls, houses, carts, boulders and trees come apart where you hit them, and the pieces have weight and stay.
