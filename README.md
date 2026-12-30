@@ -14,6 +14,19 @@ The game is not signed yet, so Windows may say it "protected your PC". To play a
 
 You need 64-bit Windows 10 or 11 and a graphics card that supports DirectX 12.
 
+## New in Playtest 6
+
+- **A journal instead of a list.** Two pages for everything: what you carry and how your body is, your skills, what you can make, what you know.
+- **Wounds have a place.** Click the part of the body that hurts and look after it with bandages, splints, poultices, salves and draughts. Broken bones take about a day, or minutes with a splint. New professions: Doctoring and Herbalism.
+- **Heavier fights.** A blow needs a real swing behind it, stamina matters, and people are pulled along by their own weapons. An axe fells trees, a sword hardly does.
+- **No health bar.** You see blood, frost, fire, poison and rot instead, and each of the 13 powers has its own look and its own way to go wrong.
+- **100 points to begin with**, nine stats to train, and everybody you meet has the same ones.
+- **An endless world.** Lands get harder and stranger the further you go, with villages, cities, dungeons, and castles of which no two are alike.
+- **Build piece by piece**, from real amounts of wood and stone, with the help of whoever you hire, recruit or capture.
+- **Crafting and enchanting** with dozens of kinds of wood, stone, metal, hide and gems. Books, runes and scrolls teach abilities.
+- **Bows that follow physics**, and a Ranger to use them. Pick your arrows up again.
+- **A main menu.** Keep your world online for friends whenever you play, or join theirs directly.
+
 ## New in Playtest 5
 
 - **A mind for everybody.** People have a character, worries, friends and rivals. They remember what you did, tell others, and sometimes get it wrong. Those you helped may refuse to fight you.
@@ -24,6 +37,7 @@ You need 64-bit Windows 10 or 11 and a graphics card that supports DirectX 12.
 - **A new class: the vampire.**
 - **New human bodies.** Every human is redrawn in one style, and stats show: strength makes them bulky, dexterity lean and cut.
 - **Heavy armor has a price.** Plate shortens your swings, heavy boots and greaves slow you down.
+
 ## New in Playtest 4
 
 - **Everything breaks into pieces.** Walls, houses, carts, boulders and trees come apart where you hit them, and the pieces have weight and stay.
@@ -44,19 +58,19 @@ You need 64-bit Windows 10 or 11 and a graphics card that supports DirectX 12.
 - **Chests you can break open**, loot on anybody, and many more weapons, potions and things to wear.
 - **Beasts, useful plants, weather and fog**, and a voice for every kind of land.
 
-A world saved in an older playtest may still open, but too much has changed, so starting a new one is better (press F10 twice).
+A world saved in an older playtest may still open, but too much has changed, so starting a new one is better (**A new world** in the menu).
 
 ## Playing together
 
 Everybody needs the same version of the game.
 
-**With Steam running**, the host presses **F7** and friends on Steam press **F8**. Steam calls the game "Spacewar" for now.
+**With Steam running**, the host sets their world to online in the menu, and friends on Steam find it under **Join a friend**. Steam calls the game "Spacewar" for now.
 
 **Without Steam:**
 
 1. The host presses **F7** in their world. The game shows an address and copies it.
 2. The host sends it to their friends.
-3. The friends copy it and press **F8** in the game.
+3. The friends type or paste it under **Join a friend** in the menu.
 
 In the same home this should work directly. **Over the internet**, the host has to open UDP port 7777 in their router ("port forwarding") and send friends their public address instead of the one the game shows. Only give it to people you trust.
 
@@ -66,7 +80,7 @@ This has only been tested on a single computer so far, not yet between two homes
 
 They are in `HOW TO PLAY.txt` inside the folder. The short version: hold the right or left mouse button to take that arm, then swipe the mouse to swing it. Faster swipes hit harder.
 
-There is no menu yet. Press Alt+F4 to quit.
+Escape opens the menu, with all keys.
 
 ## Tell us what you think
 
