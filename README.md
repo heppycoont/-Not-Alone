@@ -12,7 +12,17 @@ A physics-based fantasy roguelike where everyone you meet has a reason for what 
 
 The game is not signed yet, so Windows may say it "protected your PC". To play anyway, choose **More info**, then **Run anyway**.
 
-You need 64-bit Windows 10 or 11 and a graphics card that supports DirectX 12.
+You need 64-bit Windows 10 or 11 and a graphics card that supports DirectX 12 (with Shader Model 6). If it runs slowly, try a lower level under Settings, Graphics.
+
+## New in Playtest 7
+
+- **A quieter screen.** A thin golden bar on top for your class level, and the name and picture of a weapon only when you change it. The rest shows up when it matters and fades away.
+- **Weapons on keys.** 1 and 2 go through your weapons, 3 and 4 use what is ready. Right click things in the journal to make them favorites.
+- **Weight is real.** How strong you must be follows from what a weapon weighs and where that weight sits. Too heavy, and you drag it behind you. An adamant greatsword in one hand takes a strength of 1,000.
+- **126 materials**, more than twice as many as before, many with veins, bands, specks or a glow of their own. A grove is one kind of tree, a hillside one kind of stone.
+- **Graphics settings** for weaker computers: four levels, and a slider for everything (Escape, Settings, Graphics).
+- **Playtest page** (Ctrl+Tab): choose the seed of your world, your stats and items, and tune how the game feels.
+- **Fixed:** a crash that could happen when ice, flames or mushrooms grew on somebody. Playtest 6 has it, so please update. Also, wolves now really catch what they hunt, and people who are knocked over at a run no longer slide as far.
 
 ## New in Playtest 6
 
