@@ -14,6 +14,19 @@ The game is not signed yet, so Windows may say it "protected your PC". To play a
 
 You need 64-bit Windows 10 or 11 and a graphics card that supports DirectX 12 (with Shader Model 6). If it runs slowly, try a lower level under Settings, Graphics.
 
+## New in Playtest 8
+
+- **Bodies obey physics.** Shoves, balance, blocking, running, swimming, ice, bleeding, armor and weapon weight all follow from kilograms and force. Brace yourself, or get knocked over.
+- **The same rules for everybody.** Enemies tire like you, move like you and learn the same spells. What you see on them is what they carry, it weighs on them, and it is exactly what they drop.
+- **A place for the way you move.** Charge, Shadow Step and Levitation have a slot of their own, and books, tablets and scrolls can teach you others. Only a truly great mind can fly.
+- **Try any recipe.** Nothing is locked. Your skill decides how often it goes wrong, and a potion that goes wrong can do the opposite of what you wanted. Failed enchantments bite back.
+- **Bows, arrows and slings with real flight.** Arrows stick where they hit, and quick hands can catch one.
+- **A new class: the Druid**, with roots, groves and animals that leave them in peace.
+- **Magic that acts on the world.** Many new spells, fire that spreads, lightning that jumps, and telekinesis that lifts with real force.
+- **Rare runestones, and books that take time to read.** You have room for sixteen abilities.
+- **A map and a compass**, and characters that travel between worlds. Friends now appear beside you.
+- **Something very rare** waits in the hardest lands.
+
 ## New in Playtest 7
 
 - **A quieter screen.** A thin golden bar on top for your class level, and the name and picture of a weapon only when you change it. The rest shows up when it matters and fades away.
@@ -55,7 +68,7 @@ You need 64-bit Windows 10 or 11 and a graphics card that supports DirectX 12 (w
 - **36 new creatures**, three for every kind of land. Some hide in the ground, some steal your loot.
 - **Traces of fights you never saw.** Read what happened, search the place, bury the dead. Others will find what you leave behind, too.
 - **Powers combine.** Fire that meets ice becomes Frostflame. There are 36 combinations.
-- **Every class moves its own way.** Mages glide, warriors charge, rogues step through shadows.
+- **Every class moves its own way.** Wizards glide, warriors charge, rogues step through shadows.
 - **People with lives.** They have trades, schedules, markets and trade roads. New painted people and dwarves, too.
 - **Join friends through Steam.** The host presses F7, friends press F8.
 
