@@ -7,12 +7,26 @@ A physics-based fantasy roguelike where everyone you meet has a reason for what 
 ## Download
 
 1. Open the [latest release](https://github.com/heppycoont/-Not-Alone/releases/latest).
-2. Under **Assets**, download `NotAlone-Playtest.zip`. (The "Source code" files there are only this page, not the game.)
+2. Under **Assets**, download `NotAlone-Playtest.zip` (about 1.3 GB). (The "Source code" files there are only this page, not the game.)
 3. Unzip the whole folder, then double-click `NotAlone.exe`.
 
 The game is not signed yet, so Windows may say it "protected your PC". To play anyway, choose **More info**, then **Run anyway**.
 
 You need 64-bit Windows 10 or 11 and a graphics card that supports DirectX 12 (with Shader Model 6). If it runs slowly, try a lower level under Settings, Graphics.
+
+## New in Playtest 9
+
+- **Everybody has a new body.** People, dwarves, goblins, gremlins and ogres were all remade, with faces of their own, hair that hangs and swings, and clothes that are real things one can put on, take off and lose. The older models are still there under Settings, Graphics. Six faces to begin with: fair, rosy, freckled, painted, scarred or weathered.
+- **37 new beasts**, each with its own skeleton, painted skin and way to hunt: a pangolin armored in old swords, a mammoth that carries the winter it died in, an owl with a second face. Watch out for anything that looks like a frog.
+- **Elites and Champions.** 27 of the beasts have two rare forms each, with their own bodies and attacks. A Champion is worth telling somebody about, if you can.
+- **Sixteen people there is only one of**, each with a story, and with something you can find nowhere else.
+- **More than forty sets of armor and clothes, and 23 new weapons**, modelled by hand. All the old weapons were remade as well. Every piece is an item of its own.
+- **A pack full of real things.** 130 foods, herbs, potions, books, rings, trophies and materials modelled and painted by hand. Oak looks like oak, and gold like gold.
+- **Perks.** Every level of your class brings an insight to spend on one of 85 perks, and you start with one. Press K.
+- **Spells made of forces.** Raise a pillar of stone under somebody, tie two enemies together, walk over a lake on ice, throw everything that lies around, or send an arrow back.
+- **Lightning goes where it can.** Through water, along metal, into whoever stands in it.
+- **Music.** Seventeen pieces that come when they fit, and silence when it fits better. It has its own slider.
+- **Better in the hand.** Hands that really hold things, fixes for fighting with both mouse buttons, and ore that falls out of the rock where you see it.
 
 ## New in Playtest 8
 
